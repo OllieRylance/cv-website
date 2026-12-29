@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "@mdx-js/loader": "^3.1.0",
+    "@next/mdx": "^15.3.3",
+    "file-saver": "^2.0.5",
+    "katex": "^0.16.22",
+    "lru-cache": "^11.1.0",
+    "next": "^15.3.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.15.29",
+    "@types/react": "^19.1.6",
+    "autoprefixer": "^10.4.21",
+    "jest": "^29.7.0",
+    "postcss": "^8.5.4",
+    "tailwindcss": "^3.3.2",
+    "ts-jest": "^29.3.4",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  }
+}
